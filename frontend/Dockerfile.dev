@@ -1,7 +1,5 @@
 # Use the latest node alpine image
-FROM node:26-alpine
-
-RUN apk add --no-cache libc6-compat
+FROM node:latest
 
 # Set working directory
 WORKDIR /app/frontend
